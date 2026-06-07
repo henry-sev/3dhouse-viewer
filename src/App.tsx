@@ -77,7 +77,7 @@ function Header({ route }: { route: Route }) {
     <header className="app-header">
       <button className="brand" type="button" onClick={() => navigate('/')}>
         <Home size={22} />
-        <span>3D 看房工具</span>
+        <span>3D在线看房</span>
       </button>
       <nav className="top-nav" aria-label="主导航">
         <button className={route.page === 'map' ? 'nav-active' : ''} type="button" onClick={() => navigate('/')}>
@@ -176,7 +176,7 @@ function MapPage() {
             <div className="map-road road-c" />
             {filtered.map((community) => (
               <button
-                className={`map-marker ${selectedCommunity.id === community.id ? 'marker-active' : ''}`}
+                className={`map-marker ${community.id === 'green-park' ? 'marker-orange' : ''} ${selectedCommunity.id === community.id ? 'marker-active' : ''}`}
                 key={community.id}
                 type="button"
                 style={{ left: `${community.position.x}%`, top: `${community.position.y}%` }}

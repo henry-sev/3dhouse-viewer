@@ -347,6 +347,16 @@ button {
   background: var(--brand);
 }
 
+.map-marker.marker-orange {
+  color: #ffffff;
+  border-color: rgba(227, 111, 82, 0.48);
+  background: #e36f52;
+}
+
+.map-marker.marker-orange.marker-active {
+  background: #cf5f43;
+}
+
 .map-summary {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
